@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad final - Raizura</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="logo2.jpg" alt="Logo Raizura" class="logo">
+    <span class="menu-toggle">☰</span>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre">Nosotros</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="btn" id="toggleTheme">☀️</button>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h2>Bienvenidos al legado vivo de la música</h2>
+    <p>¡Explora la autenticidad de Raizura y descubre lo que nos hace únicos!</p>
+    <button class="btn" id="openModal">Más información</button>
+  </section>
+
+  <div class="modal" id="infoModal">
+    <div class="modal-content">
+      <h3>Conoce a Raizura</h3>
+      <p>
+        En Raizura creemos en la fuerza de las raíces que nos conectan y en la autenticidad que nos define. 
+        Somos una marca comprometida con transmitir identidad, calidad y confianza, creando experiencias que reflejan quiénes somos y hacia dónde vamos.
+      </p>
+      <button class="btn" id="closeModal">Cerrar</button>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <img src="logo.jpg" alt="Logo Raizura">
+    <div class="sobre-texto">
+      <h2>¿Quiénes somos?</h2>
+      <p>
+        Raizura es una marca cultural y trasmedia que surge del compromiso de preservar y proyectar la herencia musical de la salsa colombiana, inspirada en el legado de iconos como Fruko y sus Tesos. 
+        Nuestro propósito es reconectar a las nuevas generaciones con este ritmo que marcó la historia musical del país y que sigue latiendo en las calles, barrios y corazones de Colombia.
+      </p>
+      <p>
+        Creemos que la salsa no es solo música: es identidad, historia y resistencia.
+      </p>
+      <p>
+        Somos ritmo que se viste, cultura que se comunica y tradición que evoluciona.  
+        Somos Raizura: una marca que suena a herencia, orgullo y futuro.
+      </p>
+      <p>Visitantes: <span id="counter">0</span></p>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="galeria-contenido">
+      <div class="galeria-texto">
+        <h2>Galería</h2>
+        <p>
+          Descubre momentos clave de la historia narrativa de Raizura a través de esta galería interactiva.
+          Cada imagen guarda un fragmento del legado musical que inspira nuestro proyecto.
+        </p>
+        <p>Visitantes: <span id="counterGaleria">0</span></p>
+      </div>
+      <div class="galeria-imagenes">
+        <img src="ciudad.jpg" alt="Imagen Ciudad" id="img1">
+        <img src="imagen3.jpg" alt="Imagen 3" id="img2">
+        <img src="museo.jpg" alt="Imagen Museo" id="img3">
+        <img src="imagen1.png" alt="Imagen Micrófono" id="img4">
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form id="contactForm">
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <input type="email" id="email" placeholder="Tu correo" required>
+      <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+    <p id="formMsg"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 RAIZURA. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

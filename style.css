@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  font-family: 'Nunito Sans', 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Header */
+header {
+  background: rgb(93, 87, 87);
+  color: white;
+  padding: 40px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav { display: flex; gap: 15px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+header .logo {
+  width: 120px;      
+  height: auto;
+  border-radius: 50%;  
+}
+
+/* General Section */
+section {
+  padding: 60px 20px;
+  text-align: center;
+  color: black;
+}
+
+/* Hero */
+.hero {
+  background: url('https://cdn.pixabay.com/photo/2023/02/16/03/43/music-player-7792956_960_720.jpg') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+}
+#inicio.hero h2,
+#inicio.hero p {
+  color: white;
+}
+
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600; 
+}
+
+/* Botones */
+.btn {
+  padding: 10px 20px;
+  background: rgb(238, 2, 2);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.btn:hover { background: #797f84; }
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+
+footer {
+  background: rgb(93, 87, 87);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+.dark-mode header { background: #000; }
+.dark-mode footer { background: #000; }
+
+.dark-mode #sobre h2,
+.dark-mode #sobre p,
+.dark-mode #contacto h2,
+.dark-mode #contacto label,
+.dark-mode #contacto p {
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav { 
+    display: none; 
+    flex-direction: column;
+    background: #444;
+    position: absolute;
+    top: 50px; left: 0;
+    width: 100%;
+    text-align: center;
+  }
+  nav a { padding: 10px; display: block; }
+  .menu-toggle { display: block; }
+}
+
+
+#sobre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px; 
+  max-width: 1200px;
+  margin: auto;
+  text-align: left;
+}
+#sobre img {
+  width: 250px;
+  height: auto;
+  flex-shrink: 0;
+   border-radius: 15px;
+}
+#sobre .sobre-texto {
+  max-width: 900px;
+}
+@media (max-width: 768px) {
+  #sobre {
+    flex-direction: column;
+    text-align: center;
+  }
+  #sobre img {
+    width: 180px;
+  }
+}
+
+#galeria {
+  padding: 60px 20px;
+  background: #e30e0e;
+}
+.galeria-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+.galeria-texto {
+  flex: 1;
+  text-align: left;
+  color: white;
+}
+
+.galeria-imagenes {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 20px;
+  justify-items: center;
+  align-items: center;
+}
+
+.galeria-imagenes img {
+  width: 220px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.galeria-imagenes img:hover {
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .galeria-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+  .galeria-texto {
+    text-align: center;
+  }
+  .galeria-imagenes {
+    grid-template-columns: 1fr;
+  }
+}
